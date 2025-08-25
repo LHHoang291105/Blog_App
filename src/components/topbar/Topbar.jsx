@@ -19,28 +19,22 @@ const Topbar = () => {
             </Link>
           </li>
           <li className="topListItem">
-            <Link to="/"></Link>
-          </li>
-          <li className="topListItem">
-            {" "}
             <Link to="/" className="link">
               ABOUT
             </Link>
           </li>
           <li className="topListItem">
-            {" "}
-            <Link to="/write" className="link">
-              WRITE
-            </Link>
-          </li>
-          <li className="topListItem">
-            {" "}
             <Link to="/" className="link">
               CONTACT
             </Link>
           </li>
           <li className="topListItem">
-            {" "}
+            <Link to="/write" className="link">
+              WRITE
+            </Link>
+          </li>
+          
+          <li className="topListItem">
             <Link to="/" className="link">
               {user && "LOGOUT"}
             </Link>
